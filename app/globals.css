@@ -1,0 +1,33 @@
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css";
+
+@import "nativewind/theme";
+
+:root {
+  --color-primary: #030014;
+  --color-secondary: #151312;
+  --color-accent: #AB8BFF;
+  
+  /* Light shades */
+  --color-light-100: #D6C6FF;
+  --color-light-200: #A8B5DB;
+  --color-light-300: #9CA4AB;
+  
+  /* Dark shades */
+  --color-dark-100: #221F3D;
+  --color-dark-200: #0F0D23;
+  --color-dark-300: #000000;
+}
+
+@theme {
+  --color-primary: var(--color-primary);
+  --color-secondary: var(--color-secondary);
+  --color-accent: var(--color-accent);
+  --color-light-100: var(--color-light-100);
+  --color-light-200: var(--color-light-200);
+  --color-light-300: var(--color-light-300);
+  --color-dark-100: var(--color-dark-100);
+  --color-dark-200: var(--color-dark-200);
+  --color-dark-300: var(--color-dark-300);
+}
